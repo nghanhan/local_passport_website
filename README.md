@@ -23,7 +23,7 @@ GET `http://localhost:3000/login`
 GET `http://localhost:3000/logout`
 ![logout](public/results/logout.png)
 
-### TEST CHORME 
+### TEST URL  
 #### 4. Register
 `http://localhost:3000/register`
 Nhập username & password → submit → sang `/login`
